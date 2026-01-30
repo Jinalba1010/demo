@@ -84,3 +84,12 @@ print(sq(5))
 print(cube(5))
     
 #respostilty:name of project....
+
+class vehicle:
+    def_init_(self,m,c,nt)
+    self.model=m
+    self.color=c
+    self.no_t=nt
+
+    def display(self)
+        print(self.mode)=m
