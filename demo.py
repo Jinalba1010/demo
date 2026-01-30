@@ -9,11 +9,14 @@ print("hello , i am jivikaba")
 s ='hello'
 print(type(a),s)
 
+
+
 j='good moring'
 print(type(a),j.split()) 
 
 #j[-3]...j[9:10]..j[9:10].[::-1]..len(j),j[:]
 #-----methods------
+
 #capitalize()..title()..isalpha()..isnumeric()..islower()
 #isspace()
 
